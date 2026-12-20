@@ -29,16 +29,16 @@
     <dependencyManagement>
         <dependencies>
 <!--            Build my fix PR and try to make Too few bytes returned by the publisher (0/241) disappear-->
-<!--            <dependency>-->
-<!--                <groupId>org.apache.cxf</groupId>-->
-<!--                <artifactId>cxf-core</artifactId>-->
-<!--                <version>4.2.5-SNAPSHOT</version>-->
-<!--            </dependency>-->
-<!--            <dependency>-->
-<!--                <groupId>org.apache.cxf</groupId>-->
-<!--                <artifactId>cxf-rt-transports-http</artifactId>-->
-<!--                <version>4.2.5-SNAPSHOT</version>-->
-<!--            </dependency>-->
+            <dependency>
+                <groupId>org.apache.cxf</groupId>
+                <artifactId>cxf-core</artifactId>
+                <version>4.2.4</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.cxf</groupId>
+                <artifactId>cxf-rt-transports-http</artifactId>
+                <version>4.2.4</version>
+            </dependency>
             <dependency>
                 <groupId>org.apache.camel.springboot</groupId>
                 <artifactId>camel-spring-boot-bom</artifactId>
@@ -69,6 +69,12 @@
 <!--            <version>4.1.1</version>-->
 <!--        </dependency>-->
 
+        <dependency>
+            <groupId>se.deversity.async-test-lib</groupId>
+            <artifactId>async-test-lib</artifactId>
+            <version>1.14.3</version>
+            <scope>test</scope>
+        </dependency>
 
         <dependency>
             <groupId>org.wiremock</groupId>
@@ -143,6 +149,11 @@
             <artifactId>lombok</artifactId>
             <version>${lombok.version}</version>
             <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
         </dependency>
     </dependencies>
     <build>

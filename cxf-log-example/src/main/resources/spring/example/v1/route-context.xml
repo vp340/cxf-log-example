@@ -18,6 +18,16 @@
 
                     <!--Uncomment this to make RESP_OUT reappear :)  -->
                     <process ref="custom-processor-example_v1"/>
+                    <setProperty name="sleepTime">
+                        <constant>10000</constant>
+                    </setProperty>
+
+                    <log message="[Thread: ${threadName}] Prima dello sleep di ${exchangeProperty.sleepTime} ms"/>
+
+                    <!-- Pausa sincrona (blocca il thread per simulare carico) -->
+                    <delay asyncDelayed="false">
+                        <simple>${exchangeProperty.sleepTime}</simple>
+                    </delay>
 
 <!--                I think that the problem is the property "org.apache.cxf.logging.enable" set in the In->Headers-> "ResponseContext" that is somehow propagated -->
 <!--                to RESP_OUT Cxf Message-->

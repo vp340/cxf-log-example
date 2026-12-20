@@ -16,7 +16,7 @@ public final class CustomProcessor2 implements Processor {
 
     public void process(Exchange exchange) throws IOException {
 
-        exchange.getMessage().getHeaders().clear();
+//        exchange.getMessage().getHeaders().clear();
 
         byte[] fileBytes;
 
